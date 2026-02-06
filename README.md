@@ -24,3 +24,43 @@ The project consists of:
 
 ## 📁 Project Structure
 
+codereviewer/
+├── backend/
+│ ├── src/
+│ │ ├── controllers/
+│ │ │ └── ai.controller.js
+│ │ ├── services/
+│ │ │ └── ai.service.js
+│ │ ├── routes/
+│ │ │ └── ai.routes.js
+│ │ └── app.js
+│ ├── .env ← local only (not pushed)
+│ ├── package.json
+├── frontend/
+│ ├── src/
+│ │ ├── App.jsx
+│ │ └── main.jsx
+│ ├── package.json
+├── .gitignore
+└── README.md
+
+---
+
+## 🛠 Tech Stack
+
+- **Frontend:** React, Vite, Prism.js, Axios  
+- **Backend:** Node.js, Express  
+- **AI Model:** Groq LLM via `groq-sdk`  
+- **Styling:** Vanilla CSS
+
+---
+
+## 📦 Setup & Installation
+
+Clone the repo:
+
+```bash
+git clone https://github.com/Hacker-shivam/code-reviewer.git
+cd code-reviewer
+
+
